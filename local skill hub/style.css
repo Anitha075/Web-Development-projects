@@ -1,0 +1,135 @@
+/* 🌞 Light Mode Styles (Default) */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #fce4ec);
+  color: #333;
+  padding: 20px;
+  margin: 0;
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+h1, h2 {
+  color: #006064;
+}
+
+input, button {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: background 0.3s, color 0.3s, border 0.3s;
+}
+
+button {
+  background-color: #00acc1;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #007c91;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: background 0.3s, color 0.3s;
+}
+
+.lang-toggle {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.info-box {
+  background: #ffffffcc;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: background 0.3s, color 0.3s;
+}
+
+/* 🌙 Dark Mode Styles */
+body.dark-mode {
+  background: linear-gradient(to right, #1e1e1e, #121212);
+  color: #eee;
+}
+
+body.dark-mode h1, 
+body.dark-mode h2 {
+  color: #80deea;
+}
+
+body.dark-mode input, 
+body.dark-mode button {
+  background-color: #333;
+  color: #eee;
+  border: 1px solid #555;
+}
+
+body.dark-mode input::placeholder {
+  color: #aaa;
+}
+
+body.dark-mode .card {
+  background: #2a2a2a;
+  color: #eee;
+  box-shadow: 0 4px 6px rgba(255,255,255,0.05);
+}
+
+body.dark-mode .info-box {
+  background: rgba(40, 40, 40, 0.9);
+  color: #ddd;
+}
+
+body.dark-mode button {
+  background-color: #26c6da;
+  color: #000;
+}
+
+body.dark-mode button:hover {
+  background-color: #00acc1;
+}
+
+/* 🌗 Dark Mode Toggle Button */
+.dark-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+}
+
+.dark-toggle button {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s;
+}
+
+.dark-toggle button:hover {
+  background-color: #555;
+}
+

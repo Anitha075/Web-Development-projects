@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About - LocalSkillHub</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+      font-family: 'Poppins', sans-serif;
+      padding: 30px;
+      color: #333;
+    }
+
+    .lang-toggle {
+      position: fixed;
+      top: 10px;
+      right: 10px;
+    }
+
+    .lang-toggle button {
+      background-color: #6200ea;
+      color: white;
+      padding: 8px 14px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .lang-toggle button:hover {
+      background-color: #3700b3;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      color: #d81b60;
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      color: #00796b;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 1.15em;
+      color: #444;
+      max-width: 900px;
+      margin: 20px auto;
+      line-height: 1.8;
+      background: rgba(255, 255, 255, 0.75);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <!-- 🌐 Language Toggle -->
+  <div class="lang-toggle">
+    <button onclick="toggleLanguage()">🌐 <span id="lang-btn-text">Toggle Language</span></button>
+  </div>
+
+  <!-- Heading -->
+  <h1 data-en="About LocalSkillHub" data-te="LocalSkillHub గురించి">About LocalSkillHub</h1>
+
+  <!-- Main Paragraph -->
+  <p data-en="🌟 Welcome to LocalSkillHub, a vibrant platform built to empower <span class='highlight'>skilled youth</span> by connecting them with <span class='highlight'>local needs</span>. Whether it's repairing, teaching, designing, or organizing—every talent matters. 
+  We believe that real change begins at the community level, and LocalSkillHub is the bridge between untapped talent and meaningful opportunities." 
+     data-te="🌟 LocalSkillHubలోకి స్వాగతం! ఇది స్థానిక అవసరాలను నైపుణ్యాలున్న యువతతో అనుసంధానించడానికి రూపొందించిన ఉత్తమ వేదిక. 
+     మీ నైపుణ్యం తక్కువ కాదు—మరిచిపోయిన ప్రతిభను వెలికి తీసి, దీని ద్వారా మీరు సమాజంలో మార్పు తీసుకురాగలుగుతారు. మా లక్ష్యం, మీకు సరైన అవకాశాన్ని కల్పించడం.">
+    🌟 Welcome to LocalSkillHub, a vibrant platform built to empower <span class='highlight'>skilled youth</span> by connecting them with <span class='highlight'>local needs</span>. Whether it's repairing, teaching, designing, or organizing—every talent matters. 
+    We believe that real change begins at the community level, and LocalSkillHub is the bridge between untapped talent and meaningful opportunities.
+  </p>
+
+  <p data-en="🚀 Our vision is to create a self-reliant, skill-powered nation where no talent goes unnoticed. From remote villages to busy towns, we aim to make skill-sharing <span class='highlight'>simple</span>, <span class='highlight'>direct</span>, and <span class='highlight'>impactful</span>." 
+     data-te="🚀 మా దృష్టికోణం — ప్రతి ప్రతిభ గుర్తించబడే సమాజాన్ని నిర్మించడం. గ్రామాల్లో నుండి పట్టణాల వరకు, నైపుణ్యాన్ని పంచుకోవడం <span class='highlight'>సులభంగా</span>, <span class='highlight'>ప్రత్యక్షంగా</span>, మరియు <span class='highlight'>ప్రభావవంతంగా</span> ఉండేలా చేస్తాం.">
+    🚀 Our vision is to create a self-reliant, skill-powered nation where no talent goes unnoticed. From remote villages to busy towns, we aim to make skill-sharing <span class='highlight'>simple</span>, <span class='highlight'>direct</span>, and <span class='highlight'>impactful</span>.
+  </p>
+
+  <p data-en="💬 Join our journey, contribute your skills, discover others, and let's build a brighter tomorrow—together. Your skill is your strength, and your strength is your story. 💪" 
+     data-te="💬 ఈ ప్రయాణంలో మీరు కూడా భాగస్వాములు అవ్వండి. మీ నైపుణ్యాన్ని పంచుకోండి, ఇతరులను కనుగొనండి మరియు కలిసి మెరుగైన భవిష్యత్తు కడదాం. మీ నైపుణ్యం మీ బలం, ఆ బలమే మీ కథ 💪">
+    💬 Join our journey, contribute your skills, discover others, and let's build a brighter tomorrow—together. Your skill is your strength, and your strength is your story. 💪
+  </p>
+
+  <!-- Script -->
+  <script>
+    function toggleLanguage() {
+      const elements = document.querySelectorAll('[data-en], [data-te]');
+      const langBtnText = document.getElementById("lang-btn-text");
+
+      const currentLang = langBtnText.textContent.includes("Toggle Language") ? "en" : "te";
+      const newLang = currentLang === "en" ? "te" : "en";
+
+      elements.forEach(el => {
+        el.innerHTML = el.getAttribute(`data-${newLang}`);
+      });
+
+      langBtnText.textContent = newLang === "en" ? "Toggle Language" : "భాష మార్చు";
+    }
+  </script>
+</body>
+</html>
